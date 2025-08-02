@@ -1,0 +1,144 @@
+/* General Styling */
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #f5f7fa;
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* Header */
+.header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.header h1 {
+  font-size: 2.5rem;
+  color: #2b2d42;
+}
+
+.header p {
+  font-size: 1.2rem;
+  color: #6c757d;
+}
+
+.referral {
+  font-weight: 600;
+  color: #e63946;
+}
+
+/* Profile Card */
+.profile-card .card {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+  margin-bottom: 30px;
+}
+
+.profile-card h2 {
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+}
+
+.profile-card .amount {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #06d6a0;
+}
+
+/* Rewards Section */
+.rewards h2 {
+  margin-bottom: 15px;
+}
+
+.reward-cards {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.reward-card {
+  flex: 1 1 150px;
+  background: #fff;
+  border-radius: 10px;
+  padding: 15px;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  transition: transform 0.2s;
+}
+
+.reward-card img {
+  width: 50px;
+  margin-bottom: 10px;
+}
+
+.reward-card:hover {
+  transform: translateY(-5px);
+}
+
+/* Recent Donations Table */
+.donations table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+  background: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.donations th, .donations td {
+  padding: 12px 15px;
+  border-bottom: 1px solid #ddd;
+  text-align: left;
+}
+
+.donations th {
+  background: #edf2f4;
+  font-weight: 600;
+}
+
+.donations tr:hover {
+  background: #f1f1f1;
+}
+
+/* Leaderboard */
+.leaderboard {
+  margin-top: 30px;
+}
+
+.leaderboard ol {
+  background: #fff;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.leaderboard li {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.leaderboard li:last-child {
+  border-bottom: none;
+}
+
+.leaderboard .name {
+  font-weight: 500;
+}
+
+.leaderboard .score {
+  color: #1d3557;
+  font-weight: bold;
+}

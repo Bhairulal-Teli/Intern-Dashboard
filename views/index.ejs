@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Intern Dashboard</title>
+  <link rel="stylesheet" href="/css/index.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <h1>Welcome, <%= internData.name %>!</h1>
+      <p>Your referral code: <span class="referral"><%= internData.referralCode %></span></p>
+    </header>
+
+    <main>
+      <section class="profile-card">
+        <div class="card">
+          <h2>Total Donations Raised</h2>
+          <p class="amount">₹<%= internData.totalRaised.toLocaleString() %></p>
+        </div>
+      </section>
+
+      <section class="rewards">
+        <h2>Rewards & Unlockables</h2>
+        <div class="reward-cards">
+          <% internData.rewards.forEach(reward => { %>
+            <div class="reward-card">
+              <img src="https://cdn-icons-png.flaticon.com/512/190/190411.png" alt="Reward Icon">
+              <p><%= reward %></p>
+            </div>
+          <% }) %>
+        </div>
+      </section>
+
+      <section class="donations">
+        <h2>Recent Donations</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Donor</th>
+              <th>Amount</th>
+              <th>Date</th>
+            </tr>
+          </thead>
+          <tbody>
+            <% internData.recentDonations.forEach(donation => { %>
+              <tr>
+                <td><%= donation.donor %></td>
+                <td>₹<%= donation.amount %></td>
+                <td><%= donation.date %></td>
+              </tr>
+            <% }) %>
+          </tbody>
+        </table>
+      </section>
+
+      <section class="leaderboard">
+        <h2>Leaderboard</h2>
+        <ol>
+          <% leaderboard.forEach(person => { %>
+            <li>
+              <span class="name"><%= person.name %></span>
+              <span class="score">₹<%= person.totalRaised %></span>
+            </li>
+          <% }) %>
+        </ol>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
